@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    line-height: 1.5;
+}
+
+.navbar {
+    background-color: #1e293b;
+    color: #fff;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.usuario-activo {
+    background-color: #334155;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.contenedor {
+    max-width: 720px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+.tarjeta {
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+.tarjeta h1,
+.tarjeta h2 {
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    margin-bottom: 14px;
+    color: #475569;
+}
+
+.enlaces-lista {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.enlaces-lista li {
+    margin-bottom: 8px;
+}
+
+.campo {
+    margin-bottom: 14px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn {
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-salir {
+    background-color: #dc2626;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.btn-salir:hover {
+    background-color: #b91c1c;
+}
+
+.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}

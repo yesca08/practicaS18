@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<div class="tarjeta">
+    <h1>Bienvenido al Sistema</h1>
+    <p>
+        Esta es la página principal pública. Cualquier visitante puede ver esta información
+        sin necesidad de iniciar sesión.
+    </p>
+    <h2>Secciones disponibles</h2>
+    <ul class="enlaces-lista">
+        <li><a href="{% url 'inicio' %}">Página principal (pública)</a></li>
+        <li><a href="{% url 'panel' %}">Panel de usuario (requiere sesión)</a></li>
+        {% if not user.is_authenticated %}
+            <li><a href="{% url 'login' %}">Iniciar sesión</a></li>
+        {% endif %}
+    </ul>
+</div>
+{% endblock %}
